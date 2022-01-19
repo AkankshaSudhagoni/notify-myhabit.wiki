@@ -4,4 +4,4 @@ We are a group of two and the name of our group is **GDP2-Sec3-02**. We have alr
 ## Team Members 
 
 ### [Rohit Reddy Chandupatla](https://github.com/AkankshaSudhagoni/Notify-MyHabit/wiki/Rohit-Reddy-Chandupatla) 
-### Akanksha Sudhagoni 
+### [Akanksha Sudhagoni](https://github.com/AkankshaSudhagoni/Notify-MyHabit/wiki/Akanksha-Sudhagoni) 
