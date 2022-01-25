@@ -1,4 +1,4 @@
-**Monday, January 24, 2022,**: I've been working on the project's front end, where I constructed the app's landing page. (You can view my work in the proposal repo).
+**Monday, January 24, 2022,**: I've been working on the project's front end, where I constructed the app's landing page, you can view my work in the proposal repo.
 
 **Friday, January 21, 2022,**: I added a link to request for proposal, proposal repositories in the README.md.
 
