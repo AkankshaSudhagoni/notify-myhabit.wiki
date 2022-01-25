@@ -1,3 +1,7 @@
+**Monday, January 24, 2022,**: I've been working on the project's front end, where I constructed the app's landing page. (You can view my work in the proposal repo).
+
+**Friday, January 21, 2022,**: I added a link to request for proposal, proposal repositories in the README.md.
+
 **Thursday, January 20, 2022,**: Worked on milestone 2 and closed the issues related to milestone 2.
 
 **Monday, January 17, 2022,**: Worked with my milestone 1, where I took part in creating a group repo and described our app and I have also worked on creating a group description wiki page. On the group description wiki page, I updated it with our team information.
