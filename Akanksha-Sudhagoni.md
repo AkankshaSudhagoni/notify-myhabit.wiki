@@ -1,5 +1,6 @@
+**Friday, 28, 2022**: I tried creating login authorization pages to our app using Auth0.
 
-**Thursday, 28, 2022**: Today I completely gave my efforts in learning authorization and authentication Autho.
+**Thursday, 27, 2022**: Today I completely gave my efforts in learning authorization and authentication Auth0.
 
 **Monday, 24, 2022**: I constructed our application's login and sign-up pages, and you can see my work in the proposal repo, which has been updated in the README.md
 
