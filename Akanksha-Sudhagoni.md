@@ -1,3 +1,6 @@
+
+**Thursday, 28, 2022**: Today I completely gave my efforts in learning authorization and authentication Autho.
+
 **Monday, 24, 2022**: I constructed our application's login and sign-up pages, and you can see my work in the proposal repo, which has been updated in the README.md
 
 **Friday, 21, 2022**: I've sketched out a user interface for the login and sign-up pages.
