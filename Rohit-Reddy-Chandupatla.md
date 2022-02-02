@@ -1,3 +1,5 @@
+**Monday, January 31, 2022,**: I've been working on auth0 because I'm having some troubles, and I finally got them resolved today, and it's operating smoothly in my local.
+
 **Friday, January 28, 2022,**: I successfully set up auth0 and deployed it to Heroku.
 
 **Thursday, January 27, 2022,**: Today I worked on Auth0, Heroku deployment, and Auth0 configuration.
