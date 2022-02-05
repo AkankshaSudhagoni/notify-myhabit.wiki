@@ -1,3 +1,9 @@
+**Friday, 04, 2022**: Worked on documentation sites given as assignment for our app.
+
+**Friday, 04, 2022**: Worked on styling the front-end appearance of our app.
+
+**Thursday, 03, 2022**: Made my app deploy on Heroku using auth0 authorization.
+
 **Friday, 28, 2022**: I tried creating login authorization pages to our app using Auth0.
 
 **Thursday, 27, 2022**: Today I completely gave my efforts in learning authorization and authentication Auth0.
