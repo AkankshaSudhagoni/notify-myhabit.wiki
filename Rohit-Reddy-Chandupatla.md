@@ -1,4 +1,8 @@
-**Tuesday, February 1, 2022,**:I've dealt with data handlers for admin login, login data, and sign up data.
+**Friday, February 4, 2022,**: For our project, I have created a documentation site.
+
+**Thursday, February 3, 2022,**: I've dealt with data handlers, models, and cshtml.
+
+**Tuesday, February 1, 2022,**: I've dealt with data handlers for admin login, login data, and sign-up data.
 
 **Monday, January 31, 2022,**: I've been working on auth0 because I'm having some troubles, and I finally got them resolved today, and it's operating smoothly in my local.
 
