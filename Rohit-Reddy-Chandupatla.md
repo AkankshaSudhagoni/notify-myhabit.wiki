@@ -1,6 +1,8 @@
+**Sunday, February 6, 2022,**:I have successfully completed my work on our project's data handlers and model.
+
 **Friday, February 4, 2022,**: For our project, I have created a documentation site.
 
-**Thursday, February 3, 2022,**: I've dealt with data handlers, models, and cshtml.
+**Thursday, February 3, 2022,**: I've dealt with data handlers, models, and CSHTML.
 
 **Tuesday, February 1, 2022,**: I've dealt with data handlers for admin login, login data, and sign-up data.
 
