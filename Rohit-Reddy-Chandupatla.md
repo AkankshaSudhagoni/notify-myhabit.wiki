@@ -1,4 +1,14 @@
-**Sunday, February 6, 2022,**:I have successfully completed my work on our project's data handlers and model.
+**Friday, February 11, 2022,**: We were working on the project and had already committed and deployed our code.
+
+**Thursday, February 10, 2022,**: We were working locally and ran into some challenges, so we sat down together and decided on the adjustments that needed to be made to our project, then published it on GitHub and deployed it.
+
+**Wednesday, February 9, 2022,**: Akanksha and I worked on swagger, a Node-based static site generator that we used to describe our project.  https://akankshasudhagoni.github.io/swagger-notifymyapp/
+
+**Tuesday, February 8, 2022,**: My teammate and I worked together to build a test coverage report for our project. https://sonarcloud.io/project/overview?id=AkankshaSudhagoni_notify-myhabit
+
+**Monday, February 7, 2022,**: My professor at my institution assigned me to work on documentation sites as a milestone and we completed our documenting hosting site. https://rohitchandupatla.github.io/notify-myhabit-doc/
+
+**Sunday, February 6, 2022,**: I have successfully completed my work on our project's data handlers and model.
 
 **Friday, February 4, 2022,**: For our project, I have created a documentation site.
 
