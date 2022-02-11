@@ -1,20 +1,34 @@
-**Friday, 04, 2022**: Worked on documentation sites given as assignment for our app.
+**Thursday, February 10, 2022**: We deployed our project which we were working on all while successfully.
 
-**Friday, 04, 2022**: Worked on styling the front-end appearance of our app.
 
-**Thursday, 03, 2022**: Made my app deploy on Heroku using auth0 authorization.
+**Wednesday,February 09, 2022**: Finally, made a swagger.yml https://github.com/AkankshaSudhagoni/swagger-notifymyapp based on our project.
 
-**Friday, 28, 2022**: I tried creating login authorization pages to our app using Auth0.
+ 
 
-**Thursday, 27, 2022**: Today I completely gave my efforts in learning authorization and authentication Auth0.
+**Tuesday, February 08, 2022**: Made a test coverage analysis for our project https://sonarcloud.io/project/overview?id=AkankshaSudhagoni_notify-myhabit 
 
-**Monday, 24, 2022**: I constructed our application's login and sign-up pages, and you can see my work in the proposal repo, which has been updated in the README.md
+**Monday, February 07, 2022**: Tried to find out how to find out test coverage method for C# and **.**net.
 
-**Friday, 21, 2022**: I've sketched out a user interface for the login and sign-up pages.
+**Saturday, February 06, 2022**: Learnt how swaggerHub works and tried to create a swagger.yml for our project.
 
-**Thursday, 20, 2022**: Created issues related to milestone2 and closed all the issues in it. Updated my personal wiki. 
 
-**Monday, 17, 2022**: Created a group repo along with my teammate for our GDP2 web application. Edited the readme file by giving some insights about our application. I created a wiki page for the group repo and created also created my personal wiki page to keep updating it with my work summary.
+**Friday, February 04, 2022**: Worked on documentation sites given as assignments for our app.
+
+**Friday, February 04, 2022**: Worked on styling the front-end appearance of our app.
+
+**Thursday, February 03, 2022**: Made my app deploy on Heroku using auth0 authorization.
+
+**Friday, January 28, 2022**: I tried creating login authorization pages to our app using Auth0.
+
+**Thursday, January 27, 2022**: Today I completely gave my efforts in learning authorization and authentication Auth0.
+
+**Monday, January 24, 2022**: I constructed our application's login and sign-up pages, and you can see my work in the proposal repo, which has been updated in the README.md
+
+**Friday, January 21, 2022**: I've sketched out a user interface for the login and sign-up pages.
+
+**Thursday, January 20, 2022**: Created issues related to milestone2 and closed all the issues in it. Updated my personal wiki. 
+
+**Monday, January 17, 2022**: Created a group repo along with my teammate for our GDP2 web application. Edited the readme file by giving some insights about our application. I created a wiki page for the group repo and created also created my personal wiki page to keep updating it with my work summary.
 
 Hi!
 
