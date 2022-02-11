@@ -12,9 +12,9 @@
 **Saturday, February 06, 2022**: Learnt how swaggerHub works and tried to create a swagger.yml for our project.
 
 
-**Friday, February 04, 2022**: Worked on documentation sites given as assignments for our app.
+**Friday, February 04, 2022**: Worked on documentation sites given as assignments for our app. https://rohitchandupatla.github.io/notify-myhabit-doc/
 
-**Friday, February 04, 2022**: Worked on styling the front-end appearance of our app.
+**Friday, February 04, 2022**: Worked on styling the front-end appearance of our app. 
 
 **Thursday, February 03, 2022**: Made my app deploy on Heroku using auth0 authorization.
 
