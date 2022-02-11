@@ -1,4 +1,4 @@
-**Friday, February 11, 2022,**: We were working on the project and had already committed and deployed our code.
+**Friday, February 11, 2022,**: We were working on the project and had already committed and deployed our code. https://notify-myhabit.herokuapp.com
 
 **Thursday, February 10, 2022,**: We were working locally and ran into some challenges, so we sat down together and decided on the adjustments that needed to be made to our project, then published it on GitHub and deployed it.
 
