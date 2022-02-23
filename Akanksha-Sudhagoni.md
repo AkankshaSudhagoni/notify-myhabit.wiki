@@ -1,3 +1,18 @@
+
+
+
+
+
+**Friday, February 19, 2022,**: URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues.
+Heroku pipelines- https://dashboard.heroku.com/pipelines/9db8867b-346c-47a6-9b20-d7d674dbcd01, Google analytics- https://analytics.google.com/analytics/web/#/p304398689/reports/reportinghub
+
+
+**Wednesday, February 16, 2022**: Tried creating Google Analytics tracking data for our project.
+
+
+**Monday, February 14, 2022**: Rohit and I have been working on integrating Heroku deployment pipelines into our project.
+
+
 **Thursday, February 10, 2022**: We deployed our project which we were working on all while successfully.
 
 
