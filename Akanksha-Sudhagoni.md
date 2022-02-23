@@ -1,10 +1,16 @@
+**Monday, February 21, 2022,**: we added Codacy to our project.
 
-
-
+https://app.codacy.com/gh/AkankshaSudhagoni/notify-myhabit/dashboard?branch=main
 
 
 **Friday, February 19, 2022,**: URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues.
-Heroku pipelines- https://dashboard.heroku.com/pipelines/9db8867b-346c-47a6-9b20-d7d674dbcd01, Google analytics- https://analytics.google.com/analytics/web/#/p304398689/reports/reportinghub
+
+Heroku pipelines- https://dashboard.heroku.com/pipelines/9db8867b-346c-47a6-9b20-d7d674dbcd01
+
+Google analytics- 
+
+![WhatsApp Image 2022-02-22 at 8 04 14 PM](https://user-images.githubusercontent.com/77809588/155252459-8311ca63-f000-4aac-bcdd-75b8331390d6.jpeg)
+
 
 
 **Wednesday, February 16, 2022**: Tried creating Google Analytics tracking data for our project.
