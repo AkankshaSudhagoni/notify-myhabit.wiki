@@ -1,8 +1,10 @@
 **Friday, February 21, 2022,** Here is the link to Codacy, which we introduced to our project.
 https://app.codacy.com/gh/AkankshaSudhagoni/notify-myhabit/dashboard?branch=main
 
-**Friday, February 19, 2022,** Here are the URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues.
-Heroku pipelines https://dashboard.heroku.com/apps/notify-myhabit-application
+**Friday, February 19, 2022,** Here are the URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues. 
+
+Heroku pipelines Link -  https://dashboard.heroku.com/apps/notify-myhabit-application
+
 ![WhatsApp Image 2022-02-22 at 8 04 15 PM](https://user-images.githubusercontent.com/77590158/155250516-5e539375-c8c8-4e41-b44b-aa544e12bf1a.jpeg)
 
 
