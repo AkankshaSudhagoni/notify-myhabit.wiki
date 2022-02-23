@@ -2,7 +2,8 @@
 https://app.codacy.com/gh/AkankshaSudhagoni/notify-myhabit/dashboard?branch=main
 
 **Friday, February 19, 2022,** Here are the URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues.
-
+Heroku pipelines https://dashboard.heroku.com/apps/notify-myhabit-application
+Analytics https://analytics.google.com/analytics/web/provision/#/provision
 
 **Wednesday, February 16, 2022,**: We've been working on Google Analytics tracking data for our project.
 
