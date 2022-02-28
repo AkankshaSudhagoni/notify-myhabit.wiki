@@ -1,6 +1,8 @@
 **Friday, February 25, 2022,**: putting together all of the requirements to work on the initial testing of our project
 
 **Wednesday, February 23, 2022,**: To supplement our project, we worked on Snyk Static Security Tools.
+![Screenshot (304)](https://user-images.githubusercontent.com/77590158/155919007-24748a7e-159e-4e2a-a565-d8f6a039a53c.png)
+
 
 **Monday, February 21, 2022,**: Here is the link to Codacy, which we introduced to our project.
 https://app.codacy.com/gh/AkankshaSudhagoni/notify-myhabit/dashboard?branch=main
