@@ -1,3 +1,7 @@
+**Friday, February 25, 2022,**: We're developing requirements for our project's unit testing.
+
+**Wednesday, February 23, 2022,**: we added Snyk Static Security Tools our project.
+
 **Monday, February 21, 2022,**: we added Codacy to our project.
 
 https://app.codacy.com/gh/AkankshaSudhagoni/notify-myhabit/dashboard?branch=main
