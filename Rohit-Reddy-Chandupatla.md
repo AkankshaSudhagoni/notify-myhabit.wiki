@@ -1,7 +1,11 @@
-**Friday, February 21, 2022,** Here is the link to Codacy, which we introduced to our project.
+**Friday, February 25, 2022,**: putting together all of the requirements to work on the initial testing of our project
+
+**Wednesday, February 23, 2022,**: To supplement our project, we worked on Snyk Static Security Tools.
+
+**Monday, February 21, 2022,**: Here is the link to Codacy, which we introduced to our project.
 https://app.codacy.com/gh/AkankshaSudhagoni/notify-myhabit/dashboard?branch=main
 
-**Friday, February 19, 2022,** Here are the URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues. 
+**Friday, February 19, 2022,**: Here are the URLs to the Google Analytics and Heroku deployment pipelines where we finished and resolved the issues. 
 
 Heroku pipelines Link -  https://dashboard.heroku.com/apps/notify-myhabit-application
 
