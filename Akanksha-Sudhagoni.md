@@ -1,6 +1,8 @@
 **Friday, February 25, 2022,**: We're developing requirements for our project's unit testing.
 
 **Wednesday, February 23, 2022,**: we added Snyk Static Security Tools our project.
+![Screenshot (304)](https://user-images.githubusercontent.com/77809588/155918959-8717cc0e-e1cd-42dc-a34e-36544fef0907.png)
+
 
 **Monday, February 21, 2022,**: we added Codacy to our project.
 
