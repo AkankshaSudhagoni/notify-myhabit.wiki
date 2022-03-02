@@ -1,3 +1,5 @@
+**Monday, February 28, 2022,**: We're looking for resources and figuring out how to connect our app to Github.
+
 **Friday, February 25, 2022,**: putting together all of the requirements to work on the initial testing of our project
 
 **Wednesday, February 23, 2022,**: To supplement our project, we worked on Snyk Static Security Tools.
