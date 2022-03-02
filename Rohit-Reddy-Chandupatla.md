@@ -1,3 +1,10 @@
+**Tuesday, March 1, 2022,**: I assisted my teammate with adding our application readme, which included instructions on how to launch, install, deploy, test and links have been added to the footer.
+
+**README Link** https://github.com/AkankshaSudhagoni/notify-myhabit/blob/main/README.md
+
+
+
+
 **Monday, February 28, 2022,**: We're looking for resources and figuring out how to connect our app to Github.
 
 **Friday, February 25, 2022,**: putting together all of the requirements to work on the initial testing of our project
