@@ -1,3 +1,5 @@
+#  ⭐**GROUP ORGANIZATION** ⭐ 
+
 ## Welcome to the Notify-MyHabit wiki!
 
 
@@ -41,9 +43,6 @@ Front-end responsive design
 
 ### Login page
 ![Screenshot (310)](https://user-images.githubusercontent.com/77809588/156670261-c0bac609-7c49-4629-bc8a-e72c5869d9de.png)
-
-## Display of a habit page
-![Screenshot (312)](https://user-images.githubusercontent.com/77809588/156670324-5e710778-8821-4486-9e23-7a463bf090f3.png)
 
 ## Add Habit page
 
