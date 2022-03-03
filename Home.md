@@ -35,24 +35,25 @@ Front-end responsive design
 
 # UI Sketches
 ## Launch screen of the app
-![Screenshot (309)](https://user-images.githubusercontent.com/77809588/156669087-ee6c0c13-7ef7-4d1c-89a0-e3a0101977be.png)
-
+![Screenshot (117)](https://user-images.githubusercontent.com/77590158/156672028-726019d7-0bae-4f00-930a-ca05f3390672.png)
 
 ## Signup page
-![Screenshot (311)](https://user-images.githubusercontent.com/77809588/156669182-b7f9c076-e04a-45d9-a64d-38f83d5e996a.png)
+![Screenshot (119)](https://user-images.githubusercontent.com/77590158/156672053-3ac29ee2-5f3b-432d-a7df-719917dd8652.png)
 
 ### Login page
-![Screenshot (310)](https://user-images.githubusercontent.com/77809588/156670261-c0bac609-7c49-4629-bc8a-e72c5869d9de.png)
+![Screenshot (118)](https://user-images.githubusercontent.com/77590158/156672126-b7a599ba-0fae-4904-ba29-a22a7e395433.png)
 
 ## Add Habit page
+![Screenshot (123)](https://user-images.githubusercontent.com/77590158/156672135-180fd95d-6883-4c1a-a0fd-4272995189c4.png)
 
-![Screenshot (313)](https://user-images.githubusercontent.com/77809588/156669330-e53eb583-d66d-431c-9e63-0a22c6f23063.png)
+## View all Habit page
+![Screenshot (120)](https://user-images.githubusercontent.com/77590158/156672153-04c9a798-3d2f-41c3-b008-d46a40a9488a.png)
 
-## View Habit page
-![Screenshot (314)](https://user-images.githubusercontent.com/77809588/156669366-9b195302-f0b9-4830-864e-737a8abf9ff7.png)
+## View particular habit 
+![Screenshot (122)](https://user-images.githubusercontent.com/77590158/156672210-e862ed78-cdef-4339-9d0e-92b5a3af9bfe.png)
 
 ## Signout page
-![Screenshot (315)](https://user-images.githubusercontent.com/77809588/156669381-4e45b99d-28d4-4401-aefc-7368a2395bc8.png)
+![Screenshot (124)](https://user-images.githubusercontent.com/77590158/156672163-fcfe6e8b-3e89-49c3-9761-2c0d6b6f8a5b.png)
 
 
 
