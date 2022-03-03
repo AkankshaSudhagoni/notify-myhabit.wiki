@@ -34,7 +34,7 @@ Front-end responsive design
 ‣ Bootstrap
 
 # UI Sketches
-## Launch screen of the app
+## Landing page
 ![Screenshot (117)](https://user-images.githubusercontent.com/77590158/156672028-726019d7-0bae-4f00-930a-ca05f3390672.png)
 
 ## Signup page
