@@ -15,6 +15,22 @@ The objective of our web application is to display the habit of the student on b
 ****Admin****: The role of the Admin is to approve the habits that the user wants to update and keep on check of the habits that the user is hitting and give the user credits accordingly.
 
 
+## Stack Notes:
+Backend language + framework
+‣ C#/.NET
+
+Backend app host
+‣ Heroku
+
+Data host + type
+‣ MongoDB
+
+Front-end page plan
+‣ CSHTML
+
+Front-end responsive design
+‣ Bootstrap
+
 # Team Members
 * [Rohit Reddy Chadupatla](https://github.com/RohitChandupatla) 
 * [Akanksha Sudhagoni](https://github.com/AkankshaSudhagoni) 
