@@ -1,4 +1,4 @@
-**Tuesday, February 2, 2022,**: My teammate and I Updated our repo ```README```   https://github.com/AkankshaSudhagoni/notify-myhabit/blob/main/README.md giving complete instructions on how to deploy, launch, our application. 
+**Tuesday, March 2, 2022,**: My teammate and I Updated our repo ```README```   https://github.com/AkankshaSudhagoni/notify-myhabit/blob/main/README.md giving complete instructions on how to deploy, launch, our application. 
 
 
 **Monday, February 28, 2022,**: Looked for resources on google how to do login authentication to our app using Github.
