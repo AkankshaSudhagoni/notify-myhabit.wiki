@@ -1,3 +1,5 @@
+**Monday, March 21, 2022,**: I've updated all of the links and information about GitHub authentication, as well as all of the habit photos to make them seem nicer.
+
 **Wednesday, March 16, 2022,**: We attempted to resolve issues with GitHub login but were unable to find a solution.
 
 **Tuesday, March 1, 2022,**: I assisted my teammate with adding our application readme, which included instructions on how to launch, install, deploy, test and links have been added to the footer.
