@@ -1,3 +1,5 @@
+**Wednesday, March 23, 2022,**: Locally, we're working on GitHub authentication and unit testing.
+
 **Monday, March 21, 2022,**: I've updated all of the links and information about GitHub authentication, as well as all of the habit photos to make them seem nicer.
 
 **Wednesday, March 16, 2022,**: We attempted to resolve issues with GitHub login but were unable to find a solution.
