@@ -1,4 +1,6 @@
-**Wednesday, March 23, 2022,**: Locally, we're working on GitHub authentication and unit testing.
+**Friday, March 25, 2022,**: We started unit testing our code, and you can see the results in the repository.
+![image](https://user-images.githubusercontent.com/77590158/160226532-1fa6d074-8090-4879-938e-b5b984f5d18c.png)
+
 
 **Monday, March 21, 2022,**: I've updated all of the links and information about GitHub authentication, as well as all of the habit photos to make them seem nicer.
 
