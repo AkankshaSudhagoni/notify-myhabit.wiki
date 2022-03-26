@@ -1,3 +1,5 @@
+**Friday, March 25, 2022,**: We began unit testing and applied it to our application.
+
 **Monday, March 21, 2022,**: Worked on Footer and Header and added information about Github in our Login/Signup pages
 
 **Tuesday, March 2, 2022,**: My teammate and I Updated our repo ```README```   https://github.com/AkankshaSudhagoni/notify-myhabit/blob/main/README.md giving complete instructions on how to deploy, launch, our application. 
