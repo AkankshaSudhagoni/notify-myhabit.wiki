@@ -1,3 +1,9 @@
+**Saturday, March 26, 2022,**: The code coverage has been increased. unit-testing for methods has been added
+
+![image](https://user-images.githubusercontent.com/77590158/160250260-20142376-0561-4534-bc02-4c763d306e27.png)
+
+
+
 **Friday, March 25, 2022,**: We started unit testing our code, and you can see the results in the repository.
 
 
