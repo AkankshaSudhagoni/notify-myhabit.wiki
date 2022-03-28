@@ -1,3 +1,5 @@
+Saturday, March 26, 2022,: More code coverage has been provided, as well as unit testing for methods.
+
 **Friday, March 25, 2022,**: We began unit testing and applied it to our application.
 
 **Monday, March 21, 2022,**: Worked on Footer and Header and added information about Github in our Login/Signup pages
