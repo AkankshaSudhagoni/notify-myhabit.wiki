@@ -1,3 +1,16 @@
+**Friday, April 1, 2022,**: Finally, we released the final version of our application, along with a tag and version number 2.0.
+https://github.com/AkankshaSudhagoni/notify-myhabit/releases/tag/v2.0
+
+**Wednesday, March 31, 2022,**: The readme has been updated with new information regarding the deployment.
+https://github.com/AkankshaSudhagoni/notify-myhabit/commit/cdf42b3c71d66b30e1de4aa2b8e1c363da7b4565
+
+**Wednesday, March 30, 2022,**: We checked the application for any adjustments or needs that needed to be made, and we fixed grammatical errors.
+https://github.com/AkankshaSudhagoni/notify-myhabit/commit/e0d75bf87be2ace842661185d4388c960144c6b6
+
+
+**Sunday, March 27, 2022,**: We added client experience and took Naveen Thanuku's signature.
+https://github.com/NaveenTanuku/HabitRemainder/blob/main/client_Acceptance.md
+
 **Saturday, March 26, 2022,**: The code coverage has been increased. unit-testing for methods has been added
 
 ![image](https://user-images.githubusercontent.com/77590158/160250260-20142376-0561-4534-bc02-4c763d306e27.png)
