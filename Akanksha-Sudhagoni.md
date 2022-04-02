@@ -1,4 +1,14 @@
-Saturday, March 26, 2022,: More code coverage has been provided, as well as unit testing for methods.
+**Friday, April 1, 2022,**: Finally, with a tag and version number 2.0, we released the final version of our NotifyMyHabit application. 
+
+https://github.com/AkankshaSudhagoni/notify-myhabit/releases/tag/v2.0
+
+**Sunday, March 27, 2022,**: We added client acceptance.
+
+
+https://github.com/NaveenTanuku/HabitRemainder/blob/main/client_Acceptance.md
+
+
+**Saturday, March 26, 2022,**: More code coverage has been provided, as well as unit testing for methods.
 
 **Friday, March 25, 2022,**: We began unit testing and applied it to our application.
 
