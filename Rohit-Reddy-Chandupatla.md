@@ -1,3 +1,9 @@
+**Wednesday, April 6, 2022,**:I added our application's Final Client Acceptance link in the readme
+https://github.com/RohitChandupatla/Topic-of-the-Day/blob/main/FinalClient_Acceptance.md
+
+**Wednesday, April 6, 2022,**: I updated the readme to include our application's presentation slides.
+https://github.com/AkankshaSudhagoni/notify-myhabit/blob/main/Notify%20MyHabit.pptx
+
 **Friday, April 1, 2022,**: Finally, we released the final version of our application, along with a tag and version number 2.0.
 https://github.com/AkankshaSudhagoni/notify-myhabit/releases/tag/v2.0
 
