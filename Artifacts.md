@@ -1,16 +1,16 @@
 **4/16/22 - wiki - Rohit** ---  The wiki is useful, but I believe that updating daily work would be more efficient.
 
 
-**4/16/22 - issues - Akanksha ---
+**4/16/22 - issues - Akanksha** ---
 
 
-**4/16/22 - milestones - Rohit ---  They have a total of eight milestones, each with its own host of issues. It's a good idea to keep track of difficulties by milestone.
+**4/16/22 - milestones - Rohit** ---  They have a total of eight milestones, each with its own host of issues. It's a good idea to keep track of difficulties by milestone.
 
 
-**4/16/22 - commits - Akanksha ---
+**4/16/22 - commits - Akanksha** ---
 
 
-**4/16/22 - running app - Rohit --- The running app is excellent. The button styiling shadow section is the most beautiful part of the application, and the view all pages includes all the photographs is remarkable.
+**4/16/22 - running app - Rohit** --- The running app is excellent. The button styiling shadow section is the most beautiful part of the application, and the view all pages includes all the photographs is remarkable.
 
 
 **4/16/22 - user stories - Akanksha** --- 
@@ -45,7 +45,7 @@
 
 
 
-
+----
  
 
 **3/16/22 - wiki - Rohit**  ---  I've seen their teammates' wikis, and they need to improve them for a more efficient tracking approach. 
