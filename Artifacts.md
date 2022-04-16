@@ -1,15 +1,99 @@
-# quality review artifacts
+**4/16/22 - wiki - Rohit** ---  The wiki is useful, but I believe that updating daily work would be more efficient.
 
-• In the readme, the badges of all the documentation and analysis appear amazing.
-• 
-•
-•
-•
-•
-•
-•
-•
-•
-•
-•
+
+**4/16/22 - issues - Akanksha ---
+
+
+**4/16/22 - milestones - Rohit ---  They have a total of eight milestones, each with its own host of issues. It's a good idea to keep track of difficulties by milestone.
+
+
+**4/16/22 - commits - Akanksha ---
+
+
+**4/16/22 - running app - Rohit --- The running app is excellent. The button styiling shadow section is the most beautiful part of the application, and the view all pages includes all the photographs is remarkable.
+
+
+**4/16/22 - user stories - Akanksha** --- 
+
+
+**4/16/22 - availability of acceptance criteria - Rohit** ---  Acceptance criteria are not available in their repo, as far as I can tell.
+
+
+**4/16/22 - screen sketches - Akanksha** ---
+
+
+**4/16/22 - supporting website - Rohit** ---  I can see all of the supporting websites as badges, and badges appear to be an interesting and unique method to display information in the readme.
+
+
+**4/16/22 - client feedback - Akanksha** ---
+
+
+**4/16/22 - static analysis - Rohit** --- As Codacy is shown as a badge, I can view static analysis, and everything appears to be in order.
+
+
+**4/16/22 - unit tests/coverage - Akanksha** ---
+
+
+**4/16/22 - behavioral tests - Rohit** ---  behavioral tests are not available in their repo, as far as I can tell. 
+
+
+**4/16/22 - API specification - Akanksha** ---
+
+
+**4/16/22 - GitHub Actions and more - Rohit** --- The github workflow is excellent. They've amassed a total of 68 runs.
+
+
+
+
+
+ 
+
+**3/16/22 - wiki - Rohit**  ---  I've seen their teammates' wikis, and they need to improve them for a more efficient tracking approach. 
+
+
+**3/16/22 - issues - Akanksha** --- They have good issues created and also many of their issues are open which tells that there is some more that we can expect. </br>
+
+
+**3/16/22 - milestones - Rohit** --- They're doing a fantastic job with milestones, and I especially like their personal contributions, which include addressing assigned issues. 
+
+
+**3/16/22 - commits - Akanksha** --- Unsatisfying commit history, not everyone in the group has equal commits. 
+
+
+**3/16/22 - running app - Rohit** --- When I tried to view locations of other things in Maryville, I got the same information about the stadium on every page. I think you need to work on the application. The app is up and running, and the GitHub login is working. 
+
+
+**3/16/22 - user stories - Akanksha** --- Wiki is not giving any information about user stories detailing, only a brief project description is given.
+
+
+**3/16/22 - availability of acceptance criteria - Rohit** --- Acceptance criteria are not available in their repo, as far as I can tell.
+
+
+**3/16/22 - screen sketches - Rohit** --- No screen sketches about the project were shown on the wiki. 
+
+**3/16/22 - supporting website - Akanksha** ---Nothing in the readme shows if there are any supporting websites whereas the finished worked is could be seen if we look at the teammate's personal pages.
+
+
+**3/16/22 - client feedback - Rohit**  --- I don't see any client feedback in their repository.
+
+
+**3/16/22 - static analysis - Akanksha** --- They're doing a fantastic job with static analysis. I've witnessed Codacy. 
+
+
+**3/16/22 - unit tests/coverage - Rohit** --- looks like unit tests have been conducted on the project but were not explained clearly anywhere in the repo. 
+
+
+**3/16/22 - behavioral tests - Akanksha** --- behavioral tests are not available in their repo, as far as I can tell. 
+
+
+**3/16/22 - API specification - Rohit** --- No API specifications were been shown in the readme.
+
+
+**3/16/22 - GitHub Actions and more - Akanksha** --- The Github activities are working fine, and I've seen workflows that are up and running. 
+
+
+**3/16/22- Rohit** - The like sign in the app for the location was quite appealing to me. 
+
+
+**90%** - Because they have completed their work but have not updated the repository 
 
