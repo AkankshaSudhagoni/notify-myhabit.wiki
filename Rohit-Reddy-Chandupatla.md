@@ -1,7 +1,10 @@
+**Saturday, April 14, 2022,**: For Featured Location, I updated my peer reviews.
+https://github.com/AkankshaSudhagoni/notify-myhabit/wiki/Artifacts
+
 **Thursday, April 14, 2022,**: I've revised and finalized our client acceptance, and you can find it here.
 https://github.com/RohitChandupatla/Topic-of-the-Day/blob/main/FinalClient_Acceptance.md
 
-**Wednesday, April 6, 2022,**:I added our application's Final Client Acceptance link in the readme
+**Wednesday, April 6, 2022,**: I added our application's Final Client Acceptance link in the readme
 https://github.com/NaveenTanuku/HabitRemainder/blob/main/client_Acceptance.md
 
 **Wednesday, April 6, 2022,**: I updated the readme to include our application's presentation slides.
