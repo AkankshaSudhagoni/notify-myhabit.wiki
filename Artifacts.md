@@ -1,46 +1,46 @@
 **4/16/22 - wiki - Rohit** ---  The wiki is useful, but I believe that updating daily work would be more efficient.
 
 
-**4/16/22 - issues - Akanksha** ---
+**4/16/22 - issues - Akanksha** --- They have good issues created and also they have all of their issues closed.
 
 
 **4/16/22 - milestones - Rohit** ---  They have a total of eight milestones, each with its own host of issues. It's a good idea to keep track of difficulties by milestone.
 
 
-**4/16/22 - commits - Akanksha** ---
+**4/16/22 - commits - Akanksha** --- Good commit history and everyone in the group have equal commits.
 
 
-**4/16/22 - running app - Rohit** --- The running app is excellent. The button styiling shadow section is the most beautiful part of the application, and the view all pages includes all the photographs is remarkable.
+**4/16/22 - running app - Rohit** --- The running app is excellent. The button styling shadow section is the most beautiful part of the application, and the view of all pages including all the photographs is remarkable.
 
 
-**4/16/22 - user stories - Akanksha** --- 
-
+**4/16/22 - user stories - Akanksha** ---  Good user stories as well with all the details about the project.
+ 
 
 **4/16/22 - availability of acceptance criteria - Rohit** ---  Acceptance criteria are not available in their repo, as far as I can tell.
 
 
-**4/16/22 - screen sketches - Akanksha** ---
+**4/16/22 - screen sketches - Akanksha** --- Screen sketches about the project were shown on the wiki
 
 
 **4/16/22 - supporting website - Rohit** ---  I can see all of the supporting websites as badges, and badges appear to be an interesting and unique method to display information in the readme.
 
 
-**4/16/22 - client feedback - Akanksha** ---
+**4/16/22 - client feedback - Akanksha** --- I don't see any client feedback in their repository.
 
 
 **4/16/22 - static analysis - Rohit** --- As Codacy is shown as a badge, I can view static analysis, and everything appears to be in order.
 
 
-**4/16/22 - unit tests/coverage - Akanksha** ---
+**4/16/22 - unit tests/coverage - Akanksha** --- Good test coverage results. 
 
 
 **4/16/22 - behavioral tests - Rohit** ---  behavioral tests are not available in their repo, as far as I can tell. 
 
 
-**4/16/22 - API specification - Akanksha** ---
+**4/16/22 - API specification - Akanksha** --- Good API specifications as well.
 
 
-**4/16/22 - GitHub Actions and more - Rohit** --- The github workflow is excellent. They've amassed a total of 68 runs.
+**4/16/22 - GitHub Actions and more - Rohit** --- The GitHub workflow is excellent. They've amassed a total of 68 runs.
 
 
 
