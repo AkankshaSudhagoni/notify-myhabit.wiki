@@ -42,6 +42,18 @@
 
 **4/16/22 - GitHub Actions and more - Rohit** --- The GitHub workflow is excellent. They've amassed a total of 68 runs.
 
+Screenshots 
+
+![Screenshot (234)](https://user-images.githubusercontent.com/77590158/164556790-32568a0e-335f-43f8-9c06-2c4cdfe11af6.png)
+
+
+![Screenshot (234)](https://user-images.githubusercontent.com/77590158/164556801-023fcd7e-bc31-428b-9f09-e40e7cd899ed.png)
+
+![Screenshot (236)](https://user-images.githubusercontent.com/77590158/164556849-99d664b7-0368-4936-a518-f57775618010.png)
+
+
+![Screenshot (237)](https://user-images.githubusercontent.com/77590158/164556866-e5a4b121-6c2d-4e66-a00d-ae563b6230db.png)
+
 
 
 
